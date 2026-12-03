@@ -5,6 +5,6 @@ tags:
   - 论文阅读
   - 文生图
 ---
-![Pasted image 20260306020910](../../../../pic/Pasted%20image%2020260306020910.png)
+![LLaVA-MORE-A-Comparative-Study-of-LLMs-and-Visua-图01](../../../../pic/LLaVA-MORE-A-Comparative-Study-of-LLMs-and-Visua-图01.png)
 
 CLIP类的性能比DINO的性能好

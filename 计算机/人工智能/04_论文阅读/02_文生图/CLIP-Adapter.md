@@ -3,7 +3,7 @@ tags:
   - IJCV
   - CCF-A
 ---
-![Pasted image 20251130231245](../../../../pic/Pasted%20image%2020251130231245.png)
+![CLIP-Adapter-图01](../../../../pic/CLIP-Adapter-图01.png)
 
 | **特征**     | **CoOp (左图)**       | **CLIP-Adapter (右图)**    |
 | ---------- | ------------------- | ------------------------ |

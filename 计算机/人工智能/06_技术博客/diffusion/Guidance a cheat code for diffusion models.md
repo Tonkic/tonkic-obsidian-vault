@@ -152,4 +152,4 @@ $$
 
 这就是为什么它叫 **Classifier-Free Guidance**：它不需要额外的 classifier，而是用同一个 diffusion model 的有条件预测和无条件预测之间的差值，来构造类似 classifier guidance 的条件引导方向。
 
-![](../../../../pic/Pasted%20image%2020260613040346.png)
+![Guidance-a-cheat-code-for-diffusion-models-图01](../../../../pic/Guidance-a-cheat-code-for-diffusion-models-图01.png)

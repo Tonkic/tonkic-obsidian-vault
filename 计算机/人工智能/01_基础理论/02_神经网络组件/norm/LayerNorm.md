@@ -7,4 +7,4 @@ tags:
   - 归一化
   - 层归一化
 ---
-![Pasted image 20250924213301](../../../../../pic/Pasted%20image%2020250924213301.png)
+![LayerNorm-图01](../../../../../pic/LayerNorm-图01.png)

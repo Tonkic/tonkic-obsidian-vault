@@ -10,4 +10,4 @@ tags:
 
 - 大批量数据分成一小批一小批数据分别做归一化
 
-![Pasted image 20250924233348](../../../../../pic/Pasted%20image%2020250924233348.png)
+![batchnorm-图01](../../../../../pic/batchnorm-图01.png)

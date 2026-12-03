@@ -7,4 +7,4 @@ tags:
   - 损失函数
   - z-loss
 ---
-![Pasted image 20250927215902](../../../../../pic/Pasted%20image%2020250927215902.png)
+![z-loss-图01](../../../../../pic/z-loss-图01.png)

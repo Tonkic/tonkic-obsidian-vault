@@ -7,4 +7,4 @@ tags:
   - 嵌入
   - 相对位置
 ---
-![Pasted image 20250924232120](../../../../../pic/Pasted%20image%2020250924232120.png)
+![Relative-embeddings-图01](../../../../../pic/Relative-embeddings-图01.png)

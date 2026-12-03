@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "task": "clean-github-history",
+  "status": "working",
+  "goal": "Clean the main branch history of local-only paths, preserve those files on disk, and push the cleaned branch to GitHub.",
+  "criteria": [
+    "Public cleanup changes are committed.",
+    "Sensitive local-only paths are absent from all rewritten commits.",
+    "Remote main matches the verified rewritten main."
+  ],
+  "scope": [
+    ".gitignore",
+    "README.md",
+    "计算机/README.md",
+    "计算机/人工智能/README.md",
+    "计算机/人工智能/00_索引与参考/待整理.md",
+    "考研/README.md",
+    "数学/README.md"
+  ],
+  "constraints": [
+    "Do not stage AGENTS.md or STATE.json.",
+    "Do not stage ignored local-only files.",
+    "Rewrite only the main branch history for identified local-only paths.",
+    "Force-push to the configured GitHub remote only after verification."
+  ],
+  "current": "History rewritten and force-pushed; remote main verified at d7e0971e7ca8252dcb71c36466985593ab62af1a.",
+  "next": [
+    "Verify remote main",
+    "Close task"
+  ],
+  "blocked": [],
+  "followUp": null,
+  "change": "changes/active/clean-github-history",
+  "layer": "docs"
+}
