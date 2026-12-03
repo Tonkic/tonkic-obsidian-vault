@@ -2,10 +2,10 @@
 tags:
   - 计算机
   - 人工智能
-  - 索引
   - CCF
 ---
 
+本页保留原摘录的分类与评级，摘录时未注明目录版次和发布日期。使用时可对照[中国计算机学会推荐目录](https://www.ccf.org.cn/Academic_Evaluation/By_category/)。
 
 # 中国计算机学会推荐国际学术期刊
 

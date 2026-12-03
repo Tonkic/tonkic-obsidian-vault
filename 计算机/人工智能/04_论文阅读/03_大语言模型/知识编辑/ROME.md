@@ -52,4 +52,16 @@ t = (s, r, o)，其中 (s = Megan Rapinoe, r = plays sport professionally, o 
     - ROME技术不会重写整个 $W_{proj}$ 矩阵，而是计算出一个非常小的“补丁”,即 $Λ(C⁻¹k_*)ᵀ$
     - 然后，它把这个“补丁”加到原始的 $W_{proj}$ 矩阵上。
     - 这个操作被是“秩一更新”（rank-one update），修改后的新矩阵 Ŵ_proj 能够满足：当输入是“太空针塔”的钥匙 k* 时，输出就是“位于巴黎”的新信息 v*。
-#### TODO：看懂 $Λ(C⁻¹k_*)ᵀ$ 的计算公式(3.1)
+#### 秩一更新的推导
+
+令 $W=W_{proj}$，新事实要求 $(W+\Delta W)k_*=v_*$，所以更新必须补上残差 $r=v_*-Wk_*$。把用来估计既有行为的键按列排成 $K$，再令 $C=KK^\top$。希望在满足新约束的同时，尽量减小旧键上的输出变化，即最小化 $\|\Delta W K\|_F^2$。
+
+因为目标函数等于 $\mathrm{tr}(\Delta W C\Delta W^\top)$，对约束 $\Delta W k_*=r$ 引入向量乘子 $\lambda$，一阶条件可写成 $\Delta W C=\lambda k_*^\top$。当 $C$ 可逆且 $k_*\ne 0$ 时，右乘 $C^{-1}$ 并代回约束，可得
+
+$$
+\Delta W=\frac{(v_*-Wk_*)(C^{-1}k_*)^\top}{k_*^\top C^{-1} k_*}.
+$$
+
+分子是两个向量的外积，残差非零时秩为一。把 $k_*$ 代回去，分母正好约掉，因此编辑后的输出为 $Wk_*+r=v_*$。
+
+出处：[Meng 等，Locating and Editing Factual Associations in GPT，第 3.1 节式（2）](https://arxiv.org/abs/2202.05262)。

@@ -1,6 +1,6 @@
 # Agent workflow
 
-Read README.md before work. Use the current user request to determine the goal, scope, and completion criteria.
+Use the current user request to determine the goal, scope, and completion criteria.
 Read further docs or relevant source only as needed; no mandatory layer traversal.
 Run checks, update necessary usage docs, verify, then close with a knowledge summary.
 Docs contain purpose and usage only. Notes and temporary findings are optional.
@@ -10,7 +10,7 @@ Review git_diff, git_commit, then test and git_verify the exact commit. Integrat
 
 ## 笔记维护
 
-- 整理一个主题前先读该主题的 README。新增入口应指向有正文的笔记，或能继续导航的索引页。
-- 移动或改名时查找旧路径和旧文件名，更新相关索引、双链和附件引用。保留已有的别名和标签。
-- 遇到空白笔记，先查哪些页面引用了它。优先补全索引直接指向的条目，其余可保留为选题占位。
-- 公开笔记的同步范围见根目录 README 和 .gitignore。本地配置、凭据和私有附件留在本机。
+- 博客按目录分类。新文章放在对应的主题目录，相关概念可以在正文里用双链互引。无需另建首页、分类导航页或集中待办页。
+- 论文笔记用论文标题或可辨认的简称命名。移动或改名时检查旧文件名、双链、相对路径和图片，保留有效的别名与标签。
+- 整理空白笔记前先查看引用，保留有用途的选题占位。
+- 摘录价格、分区和排名时保留来源，区分资料适用日期与核对日期。公开同步范围见根目录的 .gitignore，本地配置、凭据和私有附件留在本机。

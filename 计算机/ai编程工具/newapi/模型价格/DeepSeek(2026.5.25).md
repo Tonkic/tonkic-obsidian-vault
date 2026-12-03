@@ -1,4 +1,7 @@
 # DeepSeek V4 模型价格
+
+2026 年 5 月 25 日的价格记录。表内数值以每百万 token 为单位，币种见各表。2026 年 12 月 3 日核对了计价单位；原记录未注明历史报价的最后复核日期。
+
 https://api-docs.deepseek.com/quick_start/pricing
 ## 人民币
 
