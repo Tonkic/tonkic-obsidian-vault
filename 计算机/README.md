@@ -9,6 +9,7 @@ tags:
 ## 入口
 
 - [[人工智能/README|人工智能]]
+- [[计算机/ai编程工具/README|AI 编程工具]]
 - [[算法/算法中的二分|算法]]
 - [[JAVA/八股/线程池|Java]]
 - [[python/闭包|Python]]
