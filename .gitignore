@@ -8,6 +8,10 @@
 .trash/
 .vs/
 .Vs/
+/AGENTS.md
+/STATE.json
+/changes/
+*_冲突文件_*
 
 
 # 本地配置、凭据与部署信息，不提交到 GitHub
