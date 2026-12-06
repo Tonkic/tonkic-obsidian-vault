@@ -1,0 +1,1 @@
+Redis（REmote DIctionary Service）是一个开源的键值对数据库服务器。
